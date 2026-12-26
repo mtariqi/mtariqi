@@ -166,7 +166,8 @@ sensitivity, and pre-registered cohort-specific evaluation in `GSE153855` and `E
   +1.21 potassium) and weaker adjusted signal in `E-MTAB-5061` (+0.51 core); primary
   pooling withheld due to unconfirmed donor non-overlap, with inconclusive external
   proteasome support.
-```[cite: 1, 15]
+```
+```
 
 ## 🧪 Selected Scientific Contributions
 
