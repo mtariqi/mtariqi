@@ -148,6 +148,26 @@ To strengthen reproducibility, I implemented the analysis through a version-cont
 
 
 The project is being developed as a reproducible computational biology framework that can support future mechanistic experiments and, following completion and collaborator approval, peer-reviewed publication.
+
+## Current T2D Research: Donor-Level Beta-Cell Reanalysis & Pre-Registered Validation
+
+Chemistry-aware donor-level pseudobulk reanalysis of **99,029 curated human beta cells**
+(48 donors; `GSE221156`, 17 T2D vs. 17 ND primary contrast) paired with `DESeq2` and `edgeR`,
+leave-one-donor-out (LODO) checks, chemistry-interaction testing, post hoc procurement-center
+sensitivity, and pre-registered cohort-specific evaluation in `GSE153855` and `E-MTAB-5061`.
+
+- **Core robustness:** 913 jointly significant primary genes → 285 cross-model core genes →
+  279 strict LODO-supported genes (`Core279`); 255/280 comparable core genes (91.1%)
+  concordant with the source study (`Bandesh et al., 2026`).
+- **Pathway findings:** Upregulated potassium-channel/excitability genes (`KCNA1`, `KCNAB1`,
+  `KCNAB2`, `KCNH8`, `KCNJ2`) and reduced aerobic-respiration enrichment; a 29-gene
+  proteasome–ubiquitin module attenuated in V3 libraries.
+- **External testing & governance:** Supportive composite scores in `GSE153855` (+1.48 core,
+  +1.21 potassium) and weaker adjusted signal in `E-MTAB-5061` (+0.51 core); primary
+  pooling withheld due to unconfirmed donor non-overlap, with inconclusive external
+  proteasome support.
+```[cite: 1, 15]
+
 ## 🧪 Selected Scientific Contributions
 
 ### Hybrid-CORE
